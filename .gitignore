@@ -1,0 +1,11 @@
+.env
+.venv/
+.venv-*/
+.claude/
+.env.*
+!.env.example
+__pycache__/
+.pytest_cache/
+*.pyc
+.streamlit/*
+!.streamlit/config.toml
